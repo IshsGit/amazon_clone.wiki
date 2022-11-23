@@ -11,3 +11,5 @@
 5. Users can access a personalized page including products they maybe interested in. 
 
 6. Users can leave reviews on products they have purchased and read other user reviews
+
+7. ReadMe

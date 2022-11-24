@@ -7,16 +7,20 @@
      - Users can log out
      - Users can test the product with a demo login and interact with same functionality as when logged in
 
-### 3. Product search (_Around two days_)
-      - Users can search products with or without filter 
+### 3. [Feature One:] Product Listings (_Around two days_)
+      - Users can access all product listings
+      - Individual product listings will link to their respective product pages
 
-### 4. Product details (_Around two days_)
-      - Users can open product lists and view their descriptions, and view images
+### 4. [Feature Two:] Product Search (_Around two days_)
+      - A user can search and query back related products 
+      - Product searches can be filtered down and return back listings given those filters
 
-### 5.  Shopping Cart (_Around two days_)
-      - Users can add/remove/edit items from the cart 
+### 5.  [Feature Three:] Shopping Cart (_Around two days_)
+      - Users can add or remove items from the cart 
+      - Quantity of the products in the cart can be changed from the cart
 
-### 6. Product review (_Around two days_)
-      - Logged users who have purchased a product can leave a review of that product
+### 6. [Feature Four:] Product review (_Around two days_)
+      - Users who have purchased a product can leave a review of that product
+      - Reviews posted by other users can be viewed
 
-### 7. Production Readme (_Around one days_)
+### 7. Production Readme (_Around one day_)

@@ -27,8 +27,22 @@
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
 
-* `has_many reviews`
+* `has_many reviews
 
+## `cart`
+| column name | data type  | details  |
+|---|---|---|
+|  `id` |  integer | not null, primary key  |
+|  `user_id` |  integer |  not null, indexed, unique |
+|  `product_id` |  integer | not null, indexed  |
+|  `quantity` | integer  |  not null |
+| `created_at`  | datetime  | not null  |
+| `updated_at`  | datetime  | not null  |
+
+* `belongs_to user`
+* `has_many products`
+* index on `user_id`
+* index on `product_id`
 
 ## `reviews`
 | column name | data type  | details  |
@@ -43,20 +57,5 @@
 
 * `belongs_to user`
 * `belongs_to product`
-* index on `user_id`
-* index on `product_id`
-
-## `cart`
-| column name | data type  | details  |
-|---|---|---|
-|  `id` |  integer | not null, primary key  |
-|  `user_id` |  integer |  not null, indexed, unique |
-|  `product_id` |  integer | not null, indexed  |
-|  `quantity` | integer  |  not null |
-| `created_at`  | datetime  | not null  |
-| `updated_at`  | datetime  | not null  |
-
-* `belongs_to user`
-* `has_many products`
 * index on `user_id`
 * index on `product_id`

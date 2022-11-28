@@ -1,3 +1,3 @@
-### Welcome to the amazon_clone wiki!
+Welcome to [place_holder]
 
-+ [MVP List](mvp-list)
+* [MVP List](https://github.com/IshsGit/amazon_clone/wiki/MVP-List)

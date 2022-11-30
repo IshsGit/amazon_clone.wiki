@@ -4,16 +4,16 @@
   * splash
 
 * /login
-  * SessionForm
+  - SessionForm
 
 * /signup
-  * SessionForm
+  - SessionForm
 
 * /products
-  * ProductShow
+  - ProductShow
 
 * /products/:id
-  * ProductIndex
+  - ProductIndex
 
 * /cart
   * cartIndex

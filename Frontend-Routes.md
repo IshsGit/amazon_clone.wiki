@@ -12,7 +12,7 @@
 * /products
   - ProductIndex
 
-* /products/:id
+* /products/:productId
   - ProductShow
 
 * /products/:productId/reviews

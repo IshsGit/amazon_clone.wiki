@@ -20,7 +20,7 @@
       - Quantity of the products in the cart can be changed from the cart
 
 ### 6. [Feature Four:] Product review (_Around two days_)
-      - Users who have purchased a product can leave a review of that product
+      - Users who have purchased a product can write or edit a product review
       - Reviews posted by other users can be viewed
 
 ### 7. Production Readme (_Around one day_)

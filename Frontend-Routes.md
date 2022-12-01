@@ -10,22 +10,13 @@
   * SessionForm
 
 * /products
-  * ProductIndex
-
-* /products/:productId
   * ProductShow
 
-* /products/:productId/reviews
-  * ProductReview
-
-* /reviews/new
-  * ReviewsForm
-
-* /reviews/:productId/edit
-  * ReviewsForm
+* /products/:id
+  * ProductIndex
 
 * /cart
-  * CartIndex
+  * cartIndex
 
   
 

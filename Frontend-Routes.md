@@ -1,26 +1,28 @@
 # Frontend Routes
 
 * / 
-  - splash
+  * splash
 
 * /login
-  - SessionForm
+  * SessionForm
 
 * /signup
-  - SessionForm
+  * SessionForm
 
 * /products
-  - ProductIndex
+  * ProductIndex
 
 * /products/:productId
-  - ProductShow
+  * ProductShow
 
 * /products/:productId/reviews
-  - ProductReview
+  * ProductReview
 * /reviews/new
-  - ReviewsForm
+  * ReviewsForm
 * /reviews/:productId/edit
-  - ReviewsForm
+  * ReviewsForm
 * /cart
-  - CartIndex
+  * CartIndex
+
+  
 

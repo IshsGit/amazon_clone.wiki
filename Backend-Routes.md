@@ -4,6 +4,8 @@
 
 + `GET /` - `StaticPagesController#root`
 
+## API Endpoints
+
 ### users
 + `POST /api/users` - creates new user
 + `GET /api/users/:id` - returns current user

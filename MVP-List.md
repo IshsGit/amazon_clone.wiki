@@ -11,16 +11,16 @@
       - Users can access all product listings
       - Individual product listings will link to their respective product pages
 
-### 4. [Feature Two:] Product Search (_Around two days_)
-      - A user can search and query back related products 
+### 4. [Feature Two: CRUD] Product Search (_Around two days_)
+      - A user can search and query back related products [READ]
       - Product searches can be filtered down and return back listings given those filters
 
-### 5.  [Feature Three:] Shopping Cart (_Around two days_)
-      - Users can add or remove items from the cart 
-      - Quantity of the products in the cart can be changed from the cart
+### 5.  [Feature Three: CRUD] Shopping Cart (_Around two days_)
+      - Users can add and view items from cart or remove items from the cart [CREATE, READ, DELETE]
+      - Quantity of the products in the cart can be changed from the cart [UPDATE]
 
-### 6. [Feature Four:] Product review (_Around two days_)
-      - Users who have purchased a product can write or edit a product review
-      - Reviews posted by other users can be viewed
+### 6. [Feature Four: CRUD] Product review (_Around two days_)
+      - Users who have purchased a product can write or edit a product review [CREATE, UPDATE]
+      - Reviews posted by other users can be viewed [READ]
 
 ### 7. Production Readme (_Around one day_)

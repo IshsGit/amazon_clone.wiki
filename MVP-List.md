@@ -1,4 +1,4 @@
-[Placeholder], is an amazon clone where a user may log in and browse products to purchase.
+Amazish is an amazon clone where a user may log in and browse products to purchase.
 
 ### 1 Hosting on Render (_less than a day_)
 
